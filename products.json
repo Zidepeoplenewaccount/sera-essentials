@@ -16,6 +16,14 @@
         "Black",
         "Pink"
       ]
+    },
+    "guide": {
+      "concern": "Facial cooling and temporary puffiness",
+      "skinTypes": "Oily, combination, normal and dry skin; sensitive skin only if cold is well tolerated.",
+      "howTo": "Fill with clean drinking water and freeze. Let the surface soften briefly, then glide gently over clean skin for short intervals. Keep it moving; never press ice directly onto one spot.",
+      "pairing": "Clean water is the safest option. Do not add lemon, essential oils, perfume or irritating kitchen ingredients.",
+      "results": "A temporarily refreshed feel and reduced appearance of puffiness. It does not treat acne, dark spots or pores.",
+      "cautions": "Avoid broken, irritated or very sensitive skin, rosacea flares, cold urticaria or reduced skin sensation. Stop if painful, numb or excessively red."
     }
   },
   {
@@ -35,6 +43,14 @@
         "Black",
         "Pink"
       ]
+    },
+    "guide": {
+      "concern": "Facial cooling and temporary puffiness",
+      "skinTypes": "Oily, combination, normal and dry skin; sensitive skin only if cold is well tolerated.",
+      "howTo": "Fill with clean drinking water and freeze. Let the surface soften briefly, then glide gently over clean skin for short intervals. Keep it moving; never press ice directly onto one spot.",
+      "pairing": "Clean water is the safest option. Avoid lemon, essential oils and perfume.",
+      "results": "A temporarily refreshed feel and reduced appearance of puffiness. It does not treat acne or pigmentation.",
+      "cautions": "Avoid broken, irritated or cold-sensitive skin. Stop if painful, numb or excessively red."
     }
   },
   {
@@ -54,6 +70,14 @@
         "Black",
         "Pink"
       ]
+    },
+    "guide": {
+      "concern": "Facial cooling and temporary puffiness",
+      "skinTypes": "Oily, combination, normal and dry skin; sensitive skin only if cold is well tolerated.",
+      "howTo": "Fill with clean drinking water and freeze. Let the surface soften briefly, then glide gently over clean skin for short intervals. Keep it moving; never press ice directly onto one spot.",
+      "pairing": "Clean water is the safest option. Avoid lemon, essential oils and perfume.",
+      "results": "A temporarily refreshed feel and reduced appearance of puffiness. It does not treat acne or pigmentation.",
+      "cautions": "Avoid broken, irritated or cold-sensitive skin. Stop if painful, numb or excessively red."
     }
   },
   {
@@ -73,6 +97,14 @@
         "Black",
         "Pink"
       ]
+    },
+    "guide": {
+      "concern": "Facial cooling and temporary puffiness",
+      "skinTypes": "Oily, combination, normal and dry skin; sensitive skin only if cold is well tolerated.",
+      "howTo": "Fill with clean drinking water and freeze. Let the surface soften briefly, then glide gently over clean skin for short intervals. Keep it moving; never press ice directly onto one spot.",
+      "pairing": "Clean water is the safest option. Avoid lemon, essential oils and perfume.",
+      "results": "A temporarily refreshed feel and reduced appearance of puffiness. It does not treat acne or pigmentation.",
+      "cautions": "Avoid broken, irritated or cold-sensitive skin. Stop if painful, numb or excessively red."
     }
   },
   {
@@ -96,6 +128,14 @@
         "Grey",
         "Light Blue"
       ]
+    },
+    "guide": {
+      "concern": "Keeping hair away and making cleansing less messy",
+      "skinTypes": "All skin types.",
+      "howTo": "Wear around the hairline while cleansing, applying masks or doing your skincare routine. Keep the bands clean and allow them to dry between uses.",
+      "pairing": "No skincare mixture is needed; this is an accessory, not a treatment.",
+      "results": "A tidier, more comfortable skincare routine. It does not change skin conditions.",
+      "cautions": "Wash regularly, especially if product or sweat builds up. Avoid wearing too tightly."
     }
   },
   {
@@ -106,7 +146,15 @@
     "price": 7960,
     "image": "images/C2CDE486-6008-4C96-A270-90D9F43A8FD3.PNG",
     "active": true,
-    "stockStatus": "low_stock"
+    "stockStatus": "low_stock",
+    "guide": {
+      "concern": "Massage and temporary smoothing of the appearance of skin",
+      "skinTypes": "Most skin types on intact body skin; avoid sensitive or inflamed areas.",
+      "howTo": "Apply a suitable body lotion or massage oil for slip, then roll gently over the body. Follow the product directions and clean after use.",
+      "pairing": "Use with a simple body moisturiser or a body oil you already tolerate. No special mixture is required.",
+      "results": "Massage may temporarily improve the feel and appearance of skin. It does not remove cellulite or cause fat loss.",
+      "cautions": "Do not use over varicose veins, bruises, wounds, rashes, painful swelling or irritated skin."
+    }
   },
   {
     "id": "sera-007",
@@ -123,6 +171,14 @@
         "Purple",
         "Pink"
       ]
+    },
+    "guide": {
+      "concern": "Keeping hair away during skincare",
+      "skinTypes": "All skin types.",
+      "howTo": "Wear while washing your face, applying skincare or doing makeup. Hand-wash gently and air-dry.",
+      "pairing": "No mixture needed.",
+      "results": "Helps keep hair away and makes routines less messy; it is not a skin treatment.",
+      "cautions": "Keep clean and avoid a tight fit."
     }
   },
   {
@@ -138,6 +194,14 @@
       "colours": [
         "White"
       ]
+    },
+    "guide": {
+      "concern": "Applying a face mask without using a reusable fabric sheet",
+      "skinTypes": "All skin types, depending on the mask formula used.",
+      "howTo": "Place a clean sheet over a clean face and apply a suitable, ready-made facial essence or mask liquid. Follow the liquid product's directions and discard the sheet after use.",
+      "pairing": "Use a formulated, skin-safe facial essence. Avoid lemon juice, undiluted acids, essential oils and food mixtures.",
+      "results": "The result depends on the mask liquid: skin may feel temporarily hydrated. The sheet itself does not treat acne or pigmentation.",
+      "cautions": "Do not reuse disposable sheets. Stop if stinging, burning or irritation occurs."
     }
   },
   {
@@ -159,6 +223,14 @@
         "Yellow",
         "White"
       ]
+    },
+    "guide": {
+      "concern": "Gentle cleansing and removing rinse-off masks",
+      "skinTypes": "Most skin types; use extra gently on sensitive or acne-inflamed skin.",
+      "howTo": "Soak in lukewarm water until soft. Use with a gentle cleanser or to remove a rinse-off mask, without scrubbing. Rinse thoroughly and air-dry.",
+      "pairing": "Pair with a mild, fragrance-free cleanser. No DIY mixture is needed.",
+      "results": "Helps remove cleanser or mask residue; it does not exfoliate deeply or treat acne.",
+      "cautions": "Wash after each use and replace when worn. Avoid rubbing active, painful breakouts."
     }
   },
   {
@@ -220,6 +292,14 @@
         "Green head",
         "White handle with purple head"
       ]
+    },
+    "guide": {
+      "concern": "At-home microneedling is not a casual skincare step",
+      "skinTypes": "Not recommended for unsupervised home use. People with active acne, eczema, infection, keloid tendency or darker marks after inflammation should seek professional advice first.",
+      "howTo": "Do not use this device at home based on online instructions. Microneedling breaks the skin barrier and requires appropriate training, sterile equipment and clinical assessment.",
+      "pairing": "Do not apply DIY mixtures or active skincare ingredients with a dermaroller.",
+      "results": "Potential outcomes depend on professional assessment and technique; home use can cause infection, scarring and pigmentation.",
+      "cautions": "Avoid self-treatment. Seek a qualified dermatologist or trained medical professional. Never share a dermaroller."
     }
   },
   {
@@ -241,6 +321,14 @@
         "Square",
         "Circular"
       ]
+    },
+    "guide": {
+      "concern": "Creating a richer lather from facial cleanser",
+      "skinTypes": "All skin types, depending on the cleanser.",
+      "howTo": "Add a small amount of your usual facial cleanser and water to the cup. Pump or whisk as directed, then apply the lather with clean hands and rinse.",
+      "pairing": "Use a gentle cleanser suited to your skin. Do not add lemon or household detergents.",
+      "results": "A foamy texture that can make cleansing feel easier. More foam does not mean deeper cleansing.",
+      "cautions": "Clean and dry the cup after use. Avoid harsh scrubbing."
     }
   },
   {
@@ -251,7 +339,15 @@
     "price": 11550,
     "image": "images/S0dd0350742554ef1939ba918fba2a4ecj.jpg_220x220q75.jpg_.avif",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Gentle facial massage",
+      "skinTypes": "Most skin types; use caution with sensitive or inflamed skin.",
+      "howTo": "On clean skin, apply a few drops of a non-comedogenic facial oil or moisturiser for slip. Glide gently outward and upward without dragging or pressing.",
+      "pairing": "Use a simple moisturiser or facial oil you already tolerate. Avoid fragranced or irritating mixtures.",
+      "results": "A relaxing massage and temporary reduction in the look of puffiness. It does not sculpt bone structure or permanently lift skin.",
+      "cautions": "Avoid active breakouts, wounds, rashes and inflamed skin. Clean the tool after every use."
+    }
   },
   {
     "id": "sera-015",
@@ -280,6 +376,14 @@
         "Green",
         "Purple"
       ]
+    },
+    "guide": {
+      "concern": "Refreshing and lightly misting hair",
+      "skinTypes": "Suitable for different hair types; scalp sensitivity varies.",
+      "howTo": "Fill with clean water or a suitable ready-made hair mist and spray lightly onto hair as needed. Clean the bottle before refilling.",
+      "pairing": "Use clean water or a formulated hair product. Do not mix household chemicals or essential oils into the bottle.",
+      "results": "Helps distribute moisture or hair mist; it does not treat scalp conditions or grow hair.",
+      "cautions": "Do not store homemade mixtures for long periods. Empty and clean regularly."
     }
   },
   {
@@ -296,6 +400,14 @@
         "Pink",
         "Blue"
       ]
+    },
+    "guide": {
+      "concern": "Gentle cleansing assistance",
+      "skinTypes": "Normal, oily and combination skin; sensitive or acne-inflamed skin should use hands instead or very light pressure.",
+      "howTo": "Wet the brush and face, apply a gentle cleanser, and move lightly without scrubbing. Rinse the brush thoroughly and let it dry.",
+      "pairing": "Pair with a mild facial cleanser. Avoid abrasive scrubs and strong acids in the same routine.",
+      "results": "Helps spread cleanser and remove surface residue. It does not clear acne or shrink pores.",
+      "cautions": "Use sparingly; over-cleansing can irritate skin. Avoid broken skin and active painful acne. Clean after use."
     }
   },
   {
@@ -311,6 +423,14 @@
       "colours": [
         "White"
       ]
+    },
+    "guide": {
+      "concern": "A warm or cool compress for comfort",
+      "skinTypes": "Most skin types, with temperature adjusted carefully.",
+      "howTo": "Use clean water. Test temperature on your wrist first, then place the towel gently on the area for a short period. Never use very hot or icy temperatures.",
+      "pairing": "Plain clean water is sufficient.",
+      "results": "May temporarily soothe and comfort skin. It does not treat acne, infections or persistent swelling.",
+      "cautions": "Avoid very hot or cold compresses, broken skin and areas with reduced sensation."
     }
   },
   {
@@ -328,6 +448,14 @@
         "White",
         "Pink"
       ]
+    },
+    "guide": {
+      "concern": "Keeping a rinse-off face mask in place",
+      "skinTypes": "All skin types, depending on the mask used.",
+      "howTo": "Apply a suitable rinse-off mask as directed, place the clean silicone cover comfortably over it, then remove and wash the cover after use.",
+      "pairing": "Use a commercially formulated face mask that suits your skin. Do not put lemon or harsh DIY mixtures underneath.",
+      "results": "Helps keep a mask in place and may reduce mess. The silicone accessory itself does not treat skin concerns.",
+      "cautions": "Do not use over irritated skin. Clean and dry thoroughly after each use; do not share."
     }
   },
   {
@@ -353,7 +481,15 @@
         "price": 1000,
         "optional": true
       }
-    ]
+    ],
+    "guide": {
+      "concern": "Blotting excess surface oil",
+      "skinTypes": "Oily and combination skin; other skin types can use occasionally.",
+      "howTo": "Gently press the clean roller or absorber onto shiny areas. Do not rub. Clean the roller according to its care instructions.",
+      "pairing": "No mixture needed. Follow with your normal moisturiser; oily skin still needs hydration.",
+      "results": "Temporarily reduces surface shine. It does not reduce how much oil your skin produces or treat acne.",
+      "cautions": "Clean the tool regularly. Avoid pressing over active, inflamed pimples."
+    }
   },
   {
     "id": "sera-020",
@@ -363,7 +499,15 @@
     "price": 4520,
     "image": "images/S99d1e2b1174942a5b9d34a70d7b71945G.jpg_220x220q75.jpg_.avif",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Gentle facial cleansing",
+      "skinTypes": "Most skin types; sensitive skin should use light pressure and infrequently.",
+      "howTo": "Soak until soft, apply a mild cleanser and glide over damp skin gently. Rinse thoroughly and air-dry between uses.",
+      "pairing": "Pair with a mild, fragrance-free cleanser.",
+      "results": "Helps lift surface dirt and cleanser residue. It is not an acne treatment.",
+      "cautions": "Do not scrub or use on broken skin. Replace when worn and allow it to dry fully."
+    }
   },
   {
     "id": "sera-021",
@@ -399,7 +543,15 @@
     "price": 5520,
     "image": "images/S76218eefc5624a1a99fecc0a35056e0cD.jpg_220x220q75.jpg_.avif",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Preparing a rinse-off face mask",
+      "skinTypes": "All skin types depending on the mask ingredients.",
+      "howTo": "Use the bowl and spatula to mix a ready-made mask according to its instructions. Apply with a clean applicator and wash the bowl immediately.",
+      "pairing": "Prefer a formulated face mask. Avoid lemon, baking soda, toothpaste, undiluted vinegar and harsh DIY recipes.",
+      "results": "Makes mask preparation cleaner and easier; results depend on the mask formula.",
+      "cautions": "Do not store leftover homemade mixtures. Clean and dry the set after use."
+    }
   },
   {
     "id": "sera-023",
@@ -420,6 +572,14 @@
     "priceBySize": {
       "Pink": 11960,
       "White": 6450
+    },
+    "guide": {
+      "concern": "Gentle facial massage and temporary puffiness",
+      "skinTypes": "Most skin types; avoid inflamed or very sensitive areas.",
+      "howTo": "Apply a little moisturiser or facial oil for slip. Glide gently along the face without pressing or dragging. Clean and dry after use.",
+      "pairing": "Use a plain moisturiser or facial oil you already tolerate.",
+      "results": "A relaxing massage and temporary refreshed appearance. It does not permanently lift, slim or reshape the face.",
+      "cautions": "Avoid active painful acne, broken skin and rashes. Do not use if the stone is chipped."
     }
   },
   {
@@ -430,7 +590,15 @@
     "price": 6285,
     "image": "images/S1a642d3efbda4f9c9a0bcf5d4e67cc02E.jpg_220x220q75.jpg_.avif",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Gentle facial massage",
+      "skinTypes": "Most skin types; avoid inflamed or highly sensitive skin.",
+      "howTo": "Use on clean skin with a little moisturiser for slip. Glide gently without tugging. Clean and dry after each use.",
+      "pairing": "A simple moisturiser you already tolerate is enough.",
+      "results": "May temporarily ease the appearance of puffiness and feel relaxing; it does not change facial structure.",
+      "cautions": "Avoid active inflamed breakouts, wounds and rashes."
+    }
   },
   {
     "id": "sera-026",
@@ -440,7 +608,15 @@
     "price": 15520,
     "image": "images/IMG_5905.WEBP",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Cleansing support",
+      "skinTypes": "Use depends on brush intensity; oily and combination skin may tolerate occasional use. Sensitive or acne-inflamed skin should be cautious.",
+      "howTo": "Follow the manufacturer's instructions. Use a gentle cleanser, the lowest comfortable setting and minimal pressure. Clean the brush head after each use.",
+      "pairing": "Pair with a mild cleanser; avoid combining with exfoliating acids or scrubs in the same session.",
+      "results": "Helps distribute cleanser and remove surface residue. It is not a treatment for acne or dark spots.",
+      "cautions": "Stop if irritation occurs. Do not use over broken skin or active painful acne. Replace brush heads as directed."
+    }
   },
   {
     "id": "sera-029",
@@ -481,6 +657,14 @@
       "Natural Stone": 30000,
       "Rose Quartz": 10000,
       "Stainless": 36000
+    },
+    "guide": {
+      "concern": "Gentle facial massage",
+      "skinTypes": "Most skin types; use extra care with sensitive or inflamed skin.",
+      "howTo": "Apply a little moisturiser for slip. Roll gently over clean skin, moving outward and upward without pressure. Clean tools after use.",
+      "pairing": "Use a simple moisturiser or facial oil you already tolerate.",
+      "results": "A relaxing routine and temporary reduction in the look of puffiness. It will not permanently lift or reshape the face.",
+      "cautions": "Avoid broken skin, rashes and active painful acne. Do not share."
     }
   },
   {
@@ -508,7 +692,15 @@
     "images": [
       "images/Hd10d6fc9bc914c6999edaa214bf8c06bn.avif",
       "images/IMG_5906.WEBP"
-    ]
+    ],
+    "guide": {
+      "concern": "Applying a fine water mist",
+      "skinTypes": "All skin types, depending on what is placed inside.",
+      "howTo": "Fill with clean water or a formulated facial mist. Spray lightly from a comfortable distance; do not spray into eyes. Clean the bottle regularly.",
+      "pairing": "Use clean water or a ready-made facial mist. Avoid homemade mixtures that can spoil.",
+      "results": "A brief refreshing sensation. Water mist alone does not replace moisturiser.",
+      "cautions": "Empty and clean regularly; do not leave homemade mixtures sitting in the bottle."
+    }
   },
   {
     "id": "sera-033",
@@ -548,6 +740,14 @@
         "Pink"
       ],
       "pairColours": true
+    },
+    "guide": {
+      "concern": "Applying rinse-off masks hygienically",
+      "skinTypes": "All skin types, depending on the mask formula.",
+      "howTo": "Use one brush to spread a thin, even layer of a suitable face mask. Rinse the brushes immediately after use and air-dry.",
+      "pairing": "Use a formulated face mask suited to your skin. Avoid lemon juice and harsh DIY mixtures.",
+      "results": "Helps apply masks neatly and reduces finger contact. The brushes do not treat skin concerns.",
+      "cautions": "Do not share without proper cleaning. Avoid applying products to broken or irritated skin."
     }
   },
   {
@@ -616,6 +816,14 @@
         "12 pairs — M",
         "12 pairs — L"
       ]
+    },
+    "guide": {
+      "concern": "Keeping moisturised hands comfortable",
+      "skinTypes": "All skin types on hands.",
+      "howTo": "Apply a hand moisturiser, then wear clean cotton gloves for a short period or overnight if comfortable. Wash gloves regularly.",
+      "pairing": "Use a plain hand cream with ingredients such as glycerin or petrolatum. Sunscreen on exposed hands can help prevent further darkening.",
+      "results": "Helps reduce moisture loss and soften dry hands. Gloves do not bleach knuckles or treat the cause of pigmentation.",
+      "cautions": "Do not wear damp or dirty gloves for long periods. Persistent or sudden darkening deserves medical assessment."
     }
   },
   {
@@ -626,7 +834,15 @@
     "price": 5540,
     "image": "Flexible Foldable Headband.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Keeping hair away during skincare and makeup",
+      "skinTypes": "All skin types.",
+      "howTo": "Wear around the hairline while cleansing or applying makeup. Clean as needed and air-dry.",
+      "pairing": "No mixture needed.",
+      "results": "Keeps hair away from the face; it does not treat skin concerns.",
+      "cautions": "Avoid a tight fit and wash regularly."
+    }
   },
   {
     "id": "sera-039",
@@ -636,7 +852,15 @@
     "price": 6500,
     "image": "Under-eye Jade Roller.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Gentle massage around the under-eye area",
+      "skinTypes": "Most skin types; avoid if the eye area is irritated or very sensitive.",
+      "howTo": "Use a tiny amount of eye moisturiser if desired. Glide gently around the orbital bone, never press on the eyeball or pull the skin.",
+      "pairing": "Use a fragrance-free eye moisturiser you already tolerate. Avoid essential oils near the eyes.",
+      "results": "May temporarily reduce the appearance of morning puffiness. It will not remove dark circles caused by genetics or pigmentation.",
+      "cautions": "Do not use on irritated skin, styes, infection or directly on the eyelid margin."
+    }
   },
   {
     "id": "sera-040",
@@ -646,7 +870,15 @@
     "price": 30280,
     "image": "Gold Jade Roller.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Gentle facial massage",
+      "skinTypes": "Most skin types; avoid inflamed or very sensitive areas.",
+      "howTo": "Glide gently over clean skin with a little moisturiser for slip. Clean and dry after use.",
+      "pairing": "A plain moisturiser is sufficient.",
+      "results": "A relaxing massage and temporary refreshed appearance; no permanent lifting or reshaping.",
+      "cautions": "Avoid broken skin and active painful breakouts. Clean regularly."
+    }
   },
   {
     "id": "sera-041",
@@ -656,7 +888,15 @@
     "price": 6575,
     "image": "Gel Eye Mask.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "A soothing compress for tired-feeling eyes",
+      "skinTypes": "Most skin types, provided the mask material is tolerated.",
+      "howTo": "Follow the product's temperature instructions. If chilled, wrap or check the temperature first and use briefly. Do not freeze unless the manufacturer specifically permits it.",
+      "pairing": "No mixture needed. Use the mask clean and dry.",
+      "results": "May temporarily soothe and ease the feeling of tired eyes. It does not treat eye disease or remove dark circles.",
+      "cautions": "Avoid extreme temperatures, pressure on the eyes and use during eye infection or irritation."
+    }
   },
   {
     "id": "sera-042",
@@ -666,7 +906,15 @@
     "price": 4500,
     "image": "Foot Scraper.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Smoothing rough skin on the feet",
+      "skinTypes": "Most skin types on intact feet.",
+      "howTo": "Use on damp skin with light pressure over rough areas only. Rinse and dry feet; apply moisturiser afterwards.",
+      "pairing": "Follow with a foot cream containing urea if suitable. Do not use acids on cracked or broken skin without advice.",
+      "results": "Can smooth surface roughness. It does not treat fungal infection, corns requiring medical care or deep cracks.",
+      "cautions": "Do not use on wounds, diabetes-related foot problems, poor circulation or reduced sensation without clinical advice."
+    }
   },
   {
     "id": "sera-043",
@@ -676,7 +924,15 @@
     "price": 2850,
     "image": "Pump Bottle.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Convenient dispensing and storage",
+      "skinTypes": "All skin types; suitability depends on the product stored inside.",
+      "howTo": "Wash and dry the bottle before filling. Use only for compatible liquids and label contents clearly.",
+      "pairing": "Use with a product in its original safe formulation; do not dilute or mix active ingredients casually.",
+      "results": "Makes dispensing easier; the bottle itself has no skincare effect.",
+      "cautions": "Do not store mixtures that can spoil. Keep away from children and clean between refills."
+    }
   },
   {
     "id": "sera-044",
@@ -686,7 +942,15 @@
     "price": 6500,
     "image": "3 in 1 Face Towel.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Keeping a face towel available for cleansing",
+      "skinTypes": "All skin types; use a soft clean section for sensitive skin.",
+      "howTo": "Use a clean, soft section to pat the face dry after washing. Avoid rubbing. Wash frequently and allow to dry fully.",
+      "pairing": "Pair with your regular gentle cleanser; no mixture needed.",
+      "results": "Helps dry the face hygienically. It does not treat acne or pigmentation.",
+      "cautions": "Use a personal towel, change it often and avoid sharing."
+    }
   },
   {
     "id": "sera-045",
@@ -696,7 +960,15 @@
     "price": 4500,
     "image": "Exfoliating Bath Pad.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Cleansing and exfoliating the body",
+      "skinTypes": "Most body skin; sensitive or eczema-prone skin should avoid vigorous exfoliation.",
+      "howTo": "Wet the pad and skin, apply body wash and use gentle strokes. Rinse and dry the pad fully after use.",
+      "pairing": "Use a gentle body wash. Do not combine with strong body acids or harsh scrubs in the same session.",
+      "results": "Removes surface dirt and may smooth rough-feeling skin. Overuse can irritate and darken skin through inflammation.",
+      "cautions": "Avoid broken, freshly shaved, sunburnt or irritated skin. Reduce frequency if skin feels sore."
+    }
   },
   {
     "id": "sera-046",
@@ -706,7 +978,15 @@
     "price": 4510,
     "image": "Cream Pump Jar.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Neat storage and dispensing of cream",
+      "skinTypes": "All skin types; depends on the cream stored.",
+      "howTo": "Wash and fully dry the jar before filling. Use clean hands or a spatula and close the lid after use.",
+      "pairing": "Store a properly formulated cream; do not mix multiple products in the jar.",
+      "results": "Makes cream easier to dispense; it does not add skincare benefits.",
+      "cautions": "Avoid contaminating products and do not refill with mixtures that may spoil."
+    }
   },
   {
     "id": "sera-047",
@@ -716,7 +996,15 @@
     "price": 7500,
     "image": "Body Brush.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Bathing and body cleansing",
+      "skinTypes": "Most body skin; sensitive skin should use a soft brush and light pressure or hands instead.",
+      "howTo": "Wet the brush and skin, apply body wash and use gentle strokes. Rinse the brush and let it dry completely.",
+      "pairing": "Use a gentle body wash. Avoid harsh exfoliating mixtures.",
+      "results": "Helps spread body wash and cleanse the skin surface. It does not remove toxins or cure body acne.",
+      "cautions": "Avoid broken, irritated or freshly shaved skin. Clean and dry the brush regularly."
+    }
   },
   {
     "id": "sera-048",
@@ -726,7 +1014,15 @@
     "price": 18500,
     "image": "Electric Foot Callus Remover.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Smoothing hard skin on the feet",
+      "skinTypes": "Only intact feet with normal sensation; people with diabetes, poor circulation or neuropathy should not use without professional advice.",
+      "howTo": "Follow the manufacturer's instructions, use the gentlest setting and keep the device moving with very light pressure. Do not try to remove all hard skin at once.",
+      "pairing": "Moisturise afterwards with a suitable foot cream. Do not use on cracked or bleeding skin.",
+      "results": "Can reduce surface callus gradually. It cannot diagnose or treat the cause of thickened skin.",
+      "cautions": "Do not use on wounds, infection, inflamed skin or areas with reduced sensation. Stop if painful."
+    }
   },
   {
     "id": "sera-049",
@@ -736,7 +1032,15 @@
     "price": 4500,
     "image": "Flat Make-up Brush Cleaner.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Cleaning makeup brushes",
+      "skinTypes": "All skin types; hygiene accessory rather than a skin treatment.",
+      "howTo": "Use a suitable brush cleanser or mild soap, work bristles over the cleaning surface, rinse thoroughly and reshape. Dry brushes horizontally with bristles hanging over an edge.",
+      "pairing": "Use a dedicated brush cleanser or mild fragrance-free soap and water.",
+      "results": "Helps remove makeup residue and oil from brushes, supporting cleaner makeup application.",
+      "cautions": "Do not soak brush handles or use harsh household chemicals. Let brushes dry fully before use."
+    }
   },
   {
     "id": "sera-050",
@@ -746,7 +1050,15 @@
     "price": 6000,
     "image": "Gel Eye Mask A.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "A soothing eye compress",
+      "skinTypes": "Most skin types if the material is tolerated.",
+      "howTo": "Use according to the manufacturer's temperature directions. Test before placing over closed eyes and use briefly without pressure.",
+      "pairing": "No mixture needed.",
+      "results": "May temporarily soothe tired-feeling eyes. It does not treat dark circles or eye conditions.",
+      "cautions": "Avoid extreme cold or heat, eye infections and direct pressure on the eyeballs."
+    }
   },
   {
     "id": "sera-051",
@@ -756,7 +1068,15 @@
     "price": 7500,
     "image": "Face Wipes Storage BoxJPG.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Organising facial wipes",
+      "skinTypes": "All skin types; storage accessory only.",
+      "howTo": "Place clean, dry wipes in the box and close the lid. Follow the wipe manufacturer's storage instructions.",
+      "pairing": "Use wipes formulated for facial skin; fragrance-free options may suit sensitive skin better.",
+      "results": "Keeps wipes organised and accessible; it does not improve skin by itself.",
+      "cautions": "Do not store damp loose wipes for long periods; clean the box regularly."
+    }
   },
   {
     "id": "sera-052",
@@ -766,7 +1086,15 @@
     "price": 8500,
     "image": "Facial Ice Roller.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Cooling facial massage and temporary puffiness",
+      "skinTypes": "Most skin types; sensitive skin should test carefully and avoid extreme cold.",
+      "howTo": "Chill as directed; do not freeze unless the maker says it is safe. Glide gently over clean skin, keep moving and clean after use.",
+      "pairing": "Use on clean skin or over a thin layer of moisturiser for glide. No DIY ingredients needed.",
+      "results": "A temporary cooling, refreshed feel and possible reduction in puffiness. It does not treat acne or dark spots.",
+      "cautions": "Avoid broken, irritated or cold-sensitive skin. Stop if painful or numb."
+    }
   },
   {
     "id": "sera-053",
@@ -776,7 +1104,15 @@
     "price": 8500,
     "image": "Facial Wash Pump with Brush.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Applying facial cleanser with a brush attachment",
+      "skinTypes": "Normal, oily and combination skin; sensitive or acne-inflamed skin should use hands or minimal pressure.",
+      "howTo": "Wet face and brush, dispense a small amount of gentle cleanser and move lightly. Rinse the brush thoroughly and let it dry.",
+      "pairing": "Use a mild cleanser suited to your skin. Avoid abrasive scrubs.",
+      "results": "Helps dispense and spread cleanser. It does not deep-clean pores or cure acne.",
+      "cautions": "Clean the brush frequently. Avoid broken skin and over-cleansing."
+    }
   },
   {
     "id": "sera-054",
@@ -786,7 +1122,15 @@
     "price": 5570,
     "image": "Facial Wash Pump with Brush A.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "Applying facial cleanser with a brush attachment",
+      "skinTypes": "Normal, oily and combination skin; sensitive or acne-inflamed skin should use hands or minimal pressure.",
+      "howTo": "Wet face and brush, dispense a small amount of gentle cleanser and move lightly. Rinse the brush thoroughly and let it dry.",
+      "pairing": "Use a mild cleanser suited to your skin. Avoid abrasive scrubs.",
+      "results": "Helps dispense and spread cleanser. It does not deep-clean pores or cure acne.",
+      "cautions": "Clean the brush frequently. Avoid broken skin and over-cleansing."
+    }
   },
   {
     "id": "sera-055",
@@ -796,7 +1140,15 @@
     "price": 6500,
     "image": "Gel Eye Mask B.JPG",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "A soothing eye compress",
+      "skinTypes": "Most skin types if the material is tolerated.",
+      "howTo": "Use according to the manufacturer's temperature directions. Test before placing over closed eyes and use briefly without pressure.",
+      "pairing": "No mixture needed.",
+      "results": "May temporarily soothe tired-feeling eyes. It does not treat dark circles or eye conditions.",
+      "cautions": "Avoid extreme cold or heat, eye infections and direct pressure on the eyeballs."
+    }
   },
   {
     "id": "sera-056",
@@ -811,6 +1163,14 @@
       "colours": [
         "White"
       ]
+    },
+    "guide": {
+      "concern": "At-home skin exfoliation and cleansing device",
+      "skinTypes": "Not suitable for everyone. Avoid with active acne, rosacea flare, eczema, broken skin or a compromised skin barrier.",
+      "howTo": "Read and follow the manufacturer's full instructions. Do not use on inflamed or damaged skin, and do not combine with strong exfoliating products in one session.",
+      "pairing": "Use only with products specifically compatible with the device instructions. Avoid DIY mixtures.",
+      "results": "Results vary by device and technique. It is not a substitute for acne treatment or professional extraction.",
+      "cautions": "Stop if painful, irritated or excessively red. Avoid use with active skin conditions unless advised by a dermatologist."
     }
   },
   {
@@ -826,6 +1186,14 @@
       "colours": [
         "White"
       ]
+    },
+    "guide": {
+      "concern": "At-home LED skincare routine",
+      "skinTypes": "Suitability depends on device wavelength, output, eye protection and the user's medical history.",
+      "howTo": "Follow the exact manufacturer's instructions and session limits. Use the supplied eye protection if specified; do not stare into LEDs.",
+      "pairing": "Use on clean, dry skin unless the manufacturer specifies otherwise. Avoid applying photosensitising products before use unless professionally advised.",
+      "results": "Evidence and outcomes vary by device. Do not expect guaranteed acne clearance, wrinkle removal or pigmentation treatment.",
+      "cautions": "Check with a clinician if you have a photosensitive condition, take photosensitising medication or have an eye condition. Stop if discomfort occurs."
     }
   },
   {
@@ -843,6 +1211,14 @@
         "Pink",
         "Chartreuse"
       ]
+    },
+    "guide": {
+      "concern": "Scalp massage while shampooing",
+      "skinTypes": "Most hair and scalp types; sensitive or inflamed scalps should use very light pressure or fingers.",
+      "howTo": "Apply shampoo to wet scalp and massage gently with the brush. Rinse the brush after use and allow it to dry.",
+      "pairing": "Use your regular shampoo suited to your scalp. No DIY mixture needed.",
+      "results": "Helps distribute shampoo and massage the scalp. It does not guarantee hair growth or treat dandruff.",
+      "cautions": "Avoid scratching, broken skin, scalp infection or painful irritation."
     }
   },
   {
@@ -853,6 +1229,14 @@
     "price": 4790,
     "image": "images/IMG_5958_small.jpg",
     "active": true,
-    "stockStatus": "in_stock"
+    "stockStatus": "in_stock",
+    "guide": {
+      "concern": "A relaxing scalp massage",
+      "skinTypes": "Most scalp types; avoid inflamed or injured scalp.",
+      "howTo": "Use gentle circular movements on the scalp without scratching. Clean and dry the massager after use.",
+      "pairing": "No mixture required. If using a scalp oil, choose a product you already tolerate and wash out as directed.",
+      "results": "Provides a relaxing massage; it does not guarantee hair growth or treat scalp conditions.",
+      "cautions": "Avoid broken, infected or painful areas. Do not share without cleaning."
+    }
   }
 ]
